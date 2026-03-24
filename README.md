@@ -120,6 +120,8 @@ Spend less time configuring, more time enjoying your smart home.
 
 ## ✨ Features
 
+- [claw-army/claude-node](https://github.com/claw-army/claude-node) - Python subprocess bridge for Claude Code CLI, giving Python code direct access to Claude Code native capabilities via stream-json.
+
 | Category | Capabilities |
 |----------|--------------|
 | **🔍 Search** | Fuzzy entity search, deep config search, system overview |
